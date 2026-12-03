@@ -4,7 +4,7 @@ Each registry revision is a deterministic, safety-filtered projection of model m
 
 Revision `00000007`:
 
-- Source revision: `2d6d9813a78ffe8bf5e26c65d5686cdf8fdb0093` (gajae-code `chore/refresh-model-profiles`, PR #8210)
+- Source revision: `28e51662fd4ace56abd532d6ae0bd504c65c452d` (gajae-code `chore/refresh-model-profiles`, PR #8210)
 - Source timestamp: `2026-12-03T02:49:40.000Z`
 - Adds 10 new provider models from latest catalog refresh: minimax-m3.1-flash, kimi-k3.1-pro, longcat-2.5, hy4, hy4-flash, qwen4-max, step-5, gemini-4-argon (opencode-go); deepseek-v4.1-flash-1017, qwen4-max (alibaba-token-plan). Updates model profiles to use latest strongest models per role for opencodego, alibaba-token-plan-*, and Fable variants. Profile count stays at 63.
 
