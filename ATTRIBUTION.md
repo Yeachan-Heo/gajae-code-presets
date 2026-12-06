@@ -49,3 +49,9 @@ Revision `00000001`:
 The upstream project is licensed under the MIT License. The imported projection omits transport configuration, headers, credentials, arbitrary request bodies, and other fields outside this registry's strict safe-data schemas.
 
 The generated revision manifest and snapshot repeat this provenance in machine-readable form.
+
+Revision `00000008`:
+
+- Source revision: `621f00fa2217e68d7b6a9de6cbcb5c482c721207` (gajae-code `chore/refresh-model-profiles`, PR #8210, merged with `dev` at `6b54d900c`)
+- Source timestamp: `2026-12-06T07:46:16.000Z`
+- Removes the 38 `google-gemini-cli` presets. That API was removed from gajae-code in #8197, and GJC 0.22.4 rejects the whole revision 7 snapshot when it sees them ("The model profile registry is unavailable", #8262). Every other preset and all 63 profiles are byte-identical to revision 7.
