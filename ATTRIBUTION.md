@@ -2,6 +2,12 @@
 
 Each registry revision is a deterministic, safety-filtered projection of model metadata and built-in model profiles from [Yeachan-Heo/gajae-code](https://github.com/Yeachan-Heo/gajae-code).
 
+Revision `00000009`:
+
+- Source revision: `f46d838eabbe225ae6f747fbd21c48ae39927253` (gajae-code `feat/gpt-6-3-astra`)
+- Source timestamp: `2026-12-12T02:18:26.000Z`
+- Adds seven GPT-6.3 Astra catalog entries and moves ten Astra profile role bindings from GPT-6.2 Astra to GPT-6.3 Astra at the same effort. Transfers Codex priority from GPT-6.2 Astra to GPT-6.3 Astra. Imports the already-landed upstream Qwen4 Max image-input and Kimi K3.1 Pro explicit reasoning-level corrections. Contains 4,808 presets and the same 63 profiles; no presets are removed and retired `google-gemini-cli` entries remain absent. GPT-6.2 Sol and all non-Astra profile bindings are unchanged.
+
 Revision `00000007`:
 
 - Source revision: `28e51662fd4ace56abd532d6ae0bd504c65c452d` (gajae-code `chore/refresh-model-profiles`, PR #8210)
