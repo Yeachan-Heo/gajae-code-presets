@@ -2,6 +2,12 @@
 
 Each registry revision is a deterministic, safety-filtered projection of model metadata and built-in model profiles from [Yeachan-Heo/gajae-code](https://github.com/Yeachan-Heo/gajae-code).
 
+Revision `00000010`:
+
+- Source revision: `77d36236b9c538b24789f4979a3dfcb6d164e693` (gajae-code `work/8720-claude-5-6-catalog`, issue #8720)
+- Source timestamp: `2026-12-21T22:45:08.000Z`
+- Adds Claude Opus 5.6 and Sonnet 5.6 catalog entries for Anthropic and the Amazon Bedrock global inference profile, and moves built-in profile roles from Opus 5.5 and Sonnet 5.5 to Opus 5.6 and Sonnet 5.6 at the same effort. Contains 4,812 presets (+4) and the same 63 profiles; no presets are removed or changed, and explicit Opus 5.5, Sonnet 5.5, and Opus 4.6 pins remain selectable.
+
 Revision `00000009`:
 
 - Source revision: `f46d838eabbe225ae6f747fbd21c48ae39927253` (gajae-code `feat/gpt-6-3-astra`)
